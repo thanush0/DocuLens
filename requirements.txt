@@ -1,0 +1,7 @@
+paddleocr
+opencv-python
+pdf2image
+numpy
+pillow
+streamlit
+pytesseract
